@@ -8,9 +8,12 @@
 
 
 
-Motor moving in the same direction move the platform in X axis
-Clockwise:moves the platform in +axis direction
-Anticlockwise:moves the platform in -x axis
+Motor moving in the same direction move the platform in X axis<br>
+Clockwise:moves the platform in +axis direction<br>
+Anticlockwise:moves the platform in -x axis<br>
+## Z Axis 
+  
+![ezgif com-video-to-gif (1)](https://user-images.githubusercontent.com/120010595/223675424-de3ccbb5-97c8-4fbe-8958-601816f81c11.gif)
 
-
-
+Motor moving in clockwise direction rolls a foam wraped roller<br>
+Outward:it causes the paper paper to move in +z direction  
